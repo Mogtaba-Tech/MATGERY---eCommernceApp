@@ -1,0 +1,19 @@
+# Keep this repository documentation-only.
+# Do not add Flutter application source or build output here.
+
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+.idea/
+.vscode/
+*.iml
+.env
+.env.*
+*.jks
+*.keystore
+key.properties
+service-account*.json
+google-services.json
+GoogleService-Info.plist
